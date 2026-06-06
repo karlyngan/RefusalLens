@@ -1,6 +1,6 @@
-# Safe Refusal Subspace Prototype
+# RefusalLens: A Safe-Refusal Subspace Prototype
 
-This repository contains the reproducible code prototype for a course paper on safe-refusal subspace identification in large language models. The prototype tests a small mechanistic hypothesis: when a model refuses harmful cybersecurity requests, its hidden states may contain a measurable refusal direction; injecting or erasing that direction can change refusal behavior under controlled settings.
+RefusalLens contains the reproducible code prototype for a course paper on safe-refusal subspace identification in large language models. The prototype tests a small mechanistic hypothesis: when a model refuses harmful cybersecurity requests, its hidden states may contain a measurable refusal direction; injecting or erasing that direction can change refusal behavior under controlled settings.
 
 The project is intentionally defensive. The prompt set is abstracted and sanitized: it describes risk categories and jailbreak wrappers, but does not include real targets, executable attack steps, exploit code, credentials, or operational details.
 

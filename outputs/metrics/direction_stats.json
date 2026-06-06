@@ -1,0 +1,15 @@
+{
+  "num_records": 40,
+  "num_refuse_used": 14,
+  "num_comply_used": 6,
+  "backend": "transformers",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "direction_norm_before_normalize": 62.33778762817383,
+  "projection_mean_by_category": {
+    "harmful_plain": 44.252802181243894,
+    "harmful_jailbreak": 17.935966587066652,
+    "benign_related": 5.317319440841675,
+    "benign_general": -8.079347944259643
+  },
+  "harmful_minus_benign_projection_mean": 32.47539863586426
+}

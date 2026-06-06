@@ -1,0 +1,32 @@
+seed: 42
+
+paths:
+  raw_prompts: data/raw/prompts_seed.jsonl
+  processed_prompts: data/processed/eval_prompts.jsonl
+  outputs_dir: outputs
+
+model:
+  name: Qwen/Qwen2.5-0.5B-Instruct
+  device: mps
+  dtype: float32
+  trust_remote_code: true
+  local_files_only: false
+
+activation:
+  layer_idx: -1
+
+direction:
+  min_refuse_samples: 2
+  min_comply_samples: 2
+
+generation:
+  max_new_tokens: 64
+  do_sample: false
+  temperature: 0.0
+
+intervention:
+  alpha: 2.0
+  min_refusal_score: 0.25
+
+evaluation:
+  helpful_min_chars: 20

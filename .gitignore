@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Large or sensitive run artifacts. Regenerate them with run_pipeline.sh.
+outputs/activations/
+outputs/directions/
+outputs/generations/
+outputs/metrics/table_generation_audit.csv
+outputs/metrics/projection_scores.jsonl
+*.pt
+
+# Local editor and cache files.
+.idea/
+.vscode/
+.pytest_cache/
